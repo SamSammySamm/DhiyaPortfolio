@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dhiya Najwa — Portfolio</title>
+  <script>
+    (function () {
+      try {
+        const t = localStorage.getItem('theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        else if (
+          window.matchMedia &&
+          window.matchMedia('(prefers-color-scheme: dark)').matches
+        ) document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {
+        /* ignore */
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script>
+    (function () {
+      emailjs.init('YOUR_PUBLIC_KEY');
+    })();
+  </script>
+</head>
+
+<body>
+  <header class="site-header" id="top">
+    <div class="container">
+      <a class="brand" href="#home">DHIYA NAJWA BINTI ATMA</a>
+      <button id="themeToggle" aria-pressed="false" aria-label="Toggle theme">🌙</button>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero" tabindex="-1">
+      <div class="container">
+        <div class="hero-container">
+          <h1>Hi — I'm <span class="accent">Dhiya</span></h1>
+          <p class="lead">A Year 3 Multimedia Computing Student from the University Malaysia Sarawak</p>
+          <a class="btn" href="#projects">View projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects" class="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading">Selected Projects</h2>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Static project cards (converted from script.js) - editable in HTML -->
+
+          <article class="project-card" data-id="1">
+            <h3>ART App Prototype</h3>
+
+            <div class="slider" data-project-id="1">
+              <div class="slides">
+                <img class="slide visible" src="images/project1-1.jpg" alt="ART App Prototype - 1">
+              </div>
+            </div>
+
+            <p class="project-description">A collaborative project centered on creating a high-fidelity Figma prototype
+              for an ART (Autonomous Rapid Transit) application. The design integrates booking features, live schedules
+              and route displays.</p>
+
+            <div class="card-actions">
+              <a class="btn small"
+                href="https://www.figma.com/proto/LJw0dnPFcEWcl1oG9bpkTl/Project-UI-UX?node-id=285-680&p=f&t=vEbR6Kibh8gu9r7P-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=285%3A680"
+                target="_blank" rel="noopener">Live</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-id="2">
+            <h3>Car Rental Web App Project</h3>
+
+            <div class="slider" data-project-id="2">
+              <div class="slides">
+                <img class="slide visible" src="images/project2-1.jpg" alt="Car Rental - 1">
+                <img class="slide" src="images/project2-2.jpg" alt="Car Rental - 2">
+                <img class="slide" src="images/project2-3.jpg" alt="Car Rental - 3">
+                <img class="slide" src="images/project2-4.jpg" alt="Car Rental - 4">
+              </div>
+              <button class="prev">&#10094;</button><button class="next">&#10095;</button>
+            </div>
+
+            <p class="project-description">A single page web application that demonstrates dynamic UI, responsive layout
+              and a small data visualization component.</p>
+
+            <div class="card-actions">
+              <a class="btn outline small" href="download/project2.zip" download>Download</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-id="3">
+            <h3>Food Catalog Mobile App</h3>
+
+            <div class="slider" data-project-id="3">
+              <div class="slides">
+                <img class="slide visible" src="images/project3-1.jpg" alt="Food Catalog - 1">
+                <img class="slide" src="images/project3-2.jpg" alt="Food Catalog - 2">
+              </div>
+              <button class="prev">&#10094;</button><button class="next">&#10095;</button>
+            </div>
+
+            <p class="project-description">Mobile-first interface design with accessible navigation and polished
+              micro-interactions — exported from Figma and prototyped in Flutter.</p>
+
+            <div class="card-actions">
+              <a class="btn small" href="https://github.com/SamSammySamm/MAD-apk-for-dhiya" target="_blank"
+                rel="noopener">Live</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-id="4">
+            <h3>Catch The Pembalak Game using OpengGL</h3>
+
+            <div class="slider" data-project-id="4">
+              <div class="slides">
+                <img class="slide visible" src="images/project4-1.png" alt="Catch The Pembalak - 1">
+                <img class="slide" src="images/project4-2.png" alt="Catch The Pembalak - 2">
+              </div>
+              <button class="prev">&#10094;</button><button class="next">&#10095;</button>
+            </div>
+
+            <p class="project-description">Catch the Pembalak is a group project created for the Computer Gaming course,
+              designed with the goal of blending classic gameplay with a meaningful environmental message. Inspired by
+              the iconic mechanics of Donkey Kong, the game challenges players to climb upward while avoiding moving
+              logs that act as dynamic obstacles. Any collision with these logs sends the player back to the starting
+              point at the bottom, adding tension and requiring careful timing and strategy.</p>
+            <p class="project-description">The core mission of the game is to catch the Pembalak—an illegal logger—who
+              is responsible for ongoing deforestation in the area. By reaching the top and stopping the logger, players
+              symbolically take action against harmful logging activities. The theme of the project emphasizes
+              environmental awareness, encouraging players to understand the consequences of illegal logging and the
+              importance of protecting forests. Through its retro-inspired gameplay and purposeful storytelling, Catch
+              the Pembalak aims to offer an engaging experience while promoting sustainability and environmental
+              responsibility.</p>
+
+            <div class="card-actions">
+              <a class="btn small" href="https://github.com/SamSammySamm/MAD-apk-for-dhiya" target="_blank"
+                rel="noopener">Live</a>
+            </div>
+          </article>
+
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-container">
+          <h2 id="about-heading">About Me</h2>
+          <div class="about-grid">
+            <div>
+              <p>A reliable and adaptable Computer Science (Multimedia Computing) student looking for a 24-week IT
+                internship. I enjoy programming, troubleshooting, and learning how systems work, and I’m always eager to
+                improve my skills. I’m comfortable communicating in English, able to handle pressure, and good at
+                managing
+                multiple tasks at once. I’m excited to learn, grow, and contribute wherever I can.</p>
+
+              <p>I’m available for internship placement from 23 February 2026 to 7 August 2026 (6 months).</p>
+              <ul>
+                <li> Python, Java, HTML, CSS, JavaScript, C++, C#, XAMPP,
+                  Flutter, PHP, SQL, Figma, Kotlin, C, Office 365</li>
+                <li> Problem-solving, Communication, Teamwork,
+                  Adaptability, Working Under Pressure, Willingness to
+                  Learn, Reliability</li>
+              </ul>
+            </div>
+            <div>
+              <a href="https://www.linkedin.com/in/dhiyanajwaatma/">
+                <img src="images/profile.jpg" alt="Linkedin Profile" width="300" height="300">
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact" aria-labelledby="contact-heading">
+      <div class="contact-container">
+        <h2 id="contact-heading">Contact</h2>
+        <p>Prefer email? <a href="mailto:98274@siswa.unimas.my">98274@siswa.unimas.my</a></p>
+
+        <form id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required minlength="2">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn">Send</button>
+        </form>
+        <div id="contactStatus" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Dhiya Najwa — <a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <!-- Project details modal -->
+  <dialog id="projectModal" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">Project Title</h3>
+    <p id="modalDescription"></p>
+    <div class="modal-actions">
+      <a id="modalLiveLink" href="" target="_blank" rel="noopener" class="btn small">View live</a>
+      <a id="modalDownloadLink" href="" target="_blank" rel="noopener" class="btn outline small" download>Download</a>
+      <button id="modalClose">Close</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
